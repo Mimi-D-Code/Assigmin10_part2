@@ -41,4 +41,17 @@ plt.close(fig)
 # 3. Draw the heatmap:      sns.heatmap(data[features].corr(), annot=True, ax=ax)
 #                           ax.tick_params(axis="y", rotation=0)
 # 4. Show it on the page:   st.pyplot(fig)
+st.header("Correlation Heatmap")
+
+# إنشاء مساحة الرسم
+fig, ax = plt.subplots(figsize=(9, 6))
+
+# رسم خريطة الارتباط الحرارية
+sns.heatmap(data[features].corr(), annot=True, ax=ax)
+
+# ضبط اتجاه أسماء الخصائص
+ax.tick_params(axis="y", rotation=0)
+
+# عرض الرسم في صفحة Streamlit
+st.pyplot(fig)
 # ========== TASK 3: END ==========
