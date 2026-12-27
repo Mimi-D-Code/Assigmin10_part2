@@ -30,7 +30,7 @@ def show_sidebar():
     with st.sidebar:
         st.markdown("### Status")
         # ========== TASK 1B: START ==========
-        # Write your name in the sidebar. Use: st.write("...")
+        st.write("Maimouna Ali Adam")
         # ========== TASK 1B: END ==========
         s = st.session_state
         st.write("**Data:**", "✅ Ready" if s.data is not None else "❌ Not loaded")
